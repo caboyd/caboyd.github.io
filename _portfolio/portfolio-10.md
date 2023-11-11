@@ -14,6 +14,4 @@ Physically Based Renderer written in Typescript. This project was created to lea
 
 Built for Chrome on Desktop.
 
-[<img src="/underwater/image.png" alt="Image of Underwater Game Prototype">](https://{{ site.website }}/{{ page.gamerepo }})
-
-
+[<img src="/images/underwater/image.png" alt="Image of Underwater Game Prototype">](https://{{ site.website }}/{{ page.gamerepo }})
