@@ -11,5 +11,5 @@ Moveable ship with affecting waves. Little mushrooms follow you around.
 
 Built with Godot Game Engine.
 
-[<img src="/images/ships/image1.png" alt="Image of Godot Ship Prototype">]()
 
+[<img src="/images/ships/image1.png" alt="Image of Godot Ship Prototype">](https://pileopoop.itch.io/ships)

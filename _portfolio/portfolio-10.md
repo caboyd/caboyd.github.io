@@ -1,6 +1,6 @@
 ---
 title: "Underwater Game Prototype"
-excerpt: "Underwater game with procedural generation and simple AI using <a href='!REPO!'>my own Webgl2 Renderer</a>.<br/><a href='!WEBSITE_URL!/underwater_game'>Live Demo Available (Firefox/Chrome on Desktop)</a><br/><img src='/images/underwater/image.png' style='max-height:400px;'>"
+excerpt: "Underwater game with procedural generation and simple AI using <a href='https://github.com/caboyd/iwo'>my own Webgl2 Renderer</a>.<br/><a href='!WEBSITE_URL!/underwater_game'>Live Demo Available (Firefox/Chrome on Desktop)</a><br/><img src='/images/underwater/image.png' style='max-height:400px;'>"
 collection: portfolio
 repo: iwo
 gamerepo: underwater_game
