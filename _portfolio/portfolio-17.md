@@ -2,6 +2,7 @@
 title: "Multiplayer Checkers (Winter 2017)"
 excerpt: "Multiplayer checkers with live chat. CakePHP 3, WebSockets, MySQL.<br/><img src='/images/checkers/5.PNG'  style='max-height:400px;'>"
 collection: portfolio
+ai: none
 repo: Game-With-Chat
 ---
 

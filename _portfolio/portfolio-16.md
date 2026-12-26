@@ -2,6 +2,7 @@
 title: "Multiplayer Snake Game (Fall 2017)"
 excerpt: "Slither.io clone with data analytics. Node.js, WebSockets, OAuth, MongoDB.<br/><img src='/images/slither/7.PNG'  style='max-height:400px;'>"
 collection: portfolio
+ai: none
 repo: URgameSlither
 ---
 

@@ -2,6 +2,7 @@
 title: "Castle Defender VR (Winter 2019)"
 excerpt: "Unity VR Project using SteamVR<br/><img src='/images/vr/a-0.jpg'  style='max-height:400px;'>"
 collection: portfolio
+ai: none
 ---
 
 Wave based defense game where player must pick up enemies and throw them to kill them.  Player loses when castle reaches zero health.  

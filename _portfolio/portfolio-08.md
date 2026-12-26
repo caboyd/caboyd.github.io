@@ -2,6 +2,7 @@
 title: "Spydo Kaleido [In Development]"
 excerpt: "Hidden object and kaleidoscope puzzle game for Android phones and tablets, made with Godot.<br/>Not released yet.<br/><img src='/images/spydo-kaleido/title.jpg' alt='Spydo Kaleido title screen' style='max-height:400px;'>"
 collection: portfolio
+ai: "Claude Opus 5.6"
 permalink: /portfolio/spydo-kaleido/
 ---
 
