@@ -15,6 +15,7 @@ Education
 
 Work experience
 ======
+* Freelance 2023 - Present
 * Remote Independent Contractor 2021 - 2023
   * Remote contracting covering frontend, backend and database administration. React, Typescript
   * 3D UX design and development. WebGL, ThreeJS
@@ -23,7 +24,7 @@ Work experience
   * Data Analyst, Dec 2020 - July 2021
     * Reviewed application change requests to ensure data architecture compliance.
     * Updated erwin data models for application change requests.
-  * Enterprise Architecture Assistant, Sept 2019 - Dec 2021
+  * Enterprise Architecture Assistant, Sept 2019 - July 2021
     * Prototyped Azure deployment and cost analysis for internal tools and applications.
     * Reviewed application change request to ensure architecture documentation compliance.
     * Produced visual diagramming of current business process flows and application architectures.
