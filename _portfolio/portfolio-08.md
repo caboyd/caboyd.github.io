@@ -1,12 +1,14 @@
 ---
 title: "Spydo Kaleido [In Development]"
-excerpt: "Hidden object and kaleidoscope puzzle game for Android phones and tablets, made with Godot.<br/>Not released yet.<br/><img src='/images/spydo-kaleido/title.jpg' alt='Spydo Kaleido title screen' style='max-height:400px;'>"
+excerpt: "Hidden object and kaleidoscope puzzle game for Android phones and tablets, made with Godot.<br/><a href='https://pileopoop.itch.io/spydo-kaleido'>Coming soon on itch.io</a><br/><img src='/images/spydo-kaleido/title.jpg' alt='Spydo Kaleido title screen' style='max-height:400px;'>"
 collection: portfolio
 ai: "Claude Opus 5.6"
 permalink: /portfolio/spydo-kaleido/
 ---
 
 A puzzle game for Android phones and tablets with two ways to play. It is still in development and not released yet.
+
+[Coming soon on itch.io](https://pileopoop.itch.io/spydo-kaleido)
 
 ![Spydo Kaleido title screen](/images/spydo-kaleido/title.jpg)
 
