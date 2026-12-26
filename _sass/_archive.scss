@@ -243,3 +243,20 @@
     }
   }
 }
+
+/* Says whether AI was used to make a project: "ai" in its front matter, "none" or the model's name */
+.ai-label {
+  display: inline-block;
+  margin: 0.25em 0 0.75em;
+  padding: 0.2em 0.7em;
+  border: 1px solid #bdc1c4;
+  border-radius: 4px;
+  color: #494e52;
+  font-size: 0.75em;
+}
+
+.ai-label--used {
+  border-color: #6a4bc4;
+  background: #f1edfb;
+  color: #3f2a85;
+}

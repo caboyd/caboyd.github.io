@@ -2,6 +2,7 @@
 title: "Realtime Ray Tracer"
 excerpt: "Realtime Ray Tracer written in Typescript using Webgl2, ImGui.<br/><a href='!WEBSITE_URL!/!REPO!'>Live Demo Available (Firefox/Chrome on Desktop)</a><br/><img src='/images/rendering/a-2.jpg'  style='max-height:400px;'>"
 collection: portfolio
+ai: none
 repo: ts-raytracer
 ---
 
@@ -16,4 +17,4 @@ UI overlay using [imgui-js](https://github.com/flyover/imgui-js)
 [Live Demo Available]({{ site.website }}/{{ page.repo }})  
 Built for Chrome on Desktop. GPU recommended.
 
-[<img src="/images/rendering/a-2.jpg" alt="Ray Traced Demoimage">](https://{{ site.website }}/{{ page.repo }})
+[<img src="/images/rendering/a-2.jpg" alt="Ray Traced Demoimage">]({{ site.website }}/{{ page.repo }})

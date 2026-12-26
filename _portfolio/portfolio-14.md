@@ -2,6 +2,7 @@
 title: "iOS Remote Car Racing Game (Fall 2018)"
 excerpt: "2D Sprite based, realtime networked, racing game with Firebase leaderboard system.<br/><img src='/images/ios/p2p-rcr1.png'  style='max-height:400px;'>"
 collection: portfolio
+ai: none
 repo: ios-remote-racing
 ---
 

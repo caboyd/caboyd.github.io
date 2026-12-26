@@ -1,6 +1,7 @@
 ---
 title: "3D Platformer (Winter 2018)"
 collection: portfolio
+ai: none
 repo: CS409-A6-Typescript-WebGL2
 repo2: CS409-201810-A6
 excerpt: "Third person game with Blinn-Phong rendering, shadows, physics, animation, pathfinding, and particles.<br/>C++/OpenGL and Typescript/Webgl2 implementations.<br/><a href='!WEBSITE_URL!/!REPO!'>Live Demo Available (Firefox/Chrome on Desktop)</a><br/><img src='/images/cs409/a-3.jpg'  style='max-height:400px;'>"
