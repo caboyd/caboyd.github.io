@@ -15,6 +15,8 @@ Education
 
 Work experience
 ======
+* Freelance 2023 - Present
+
 * Remote Independent Contractor 2021 - 2023
   * Remote contracting covering frontend, backend and database administration. React, Typescript
   * 3D UX design and development. WebGL, ThreeJS
