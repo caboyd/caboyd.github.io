@@ -20,10 +20,10 @@ Work experience
   * 3D UX design and development. WebGL, ThreeJS
 
 * Agriculture and Agri-Food Canada (AAFC) Sept 2019 - July 2021 
-  * Data Analyst | Dec 2020 - July 2021
+  * Data Analyst, Dec 2020 - July 2021
     * Reviewed application change requests to ensure data architecture compliance.
     * Updated erwin data models for application change requests.
-  * Enterprise Architecture Assistant | Sept 2019 - Dec 2021
+  * Enterprise Architecture Assistant, Sept 2019 - Dec 2021
     * Prototyped Azure deployment and cost analysis for internal tools and applications.
     * Reviewed application change request to ensure architecture documentation compliance.
     * Produced visual diagramming of current business process flows and application architectures.
@@ -48,7 +48,7 @@ Skills
 This list include technologies and programming concepts I have used in personal and work projects.
 
  * Languages:
-    * **Typescript
+    * Typescript
     * C/C++
     * SQL
     * HTML/JS/CSS
@@ -91,17 +91,3 @@ This list include technologies and programming concepts I have used in personal 
     * Morph Target and Skinned Mesh Animation
     * Splines
     * Particles
-
-
-Publications
-======
-  <ul>{% for post in site.publications %}
-    {% include archive-single-cv.html %}
-  {% endfor %}</ul>
-  
-Talks
-======
-  <ul>{% for post in site.talks %}
-    {% include archive-single-talk-cv.html %}
-  {% endfor %}</ul>
-  

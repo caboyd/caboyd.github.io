@@ -16,4 +16,4 @@ UI overlay using [imgui-js](https://github.com/flyover/imgui-js)
 [Live Demo Available]({{ site.website }}/{{ page.repo }})  
 Built for Chrome on Desktop. GPU recommended.
 
-[<img src="/images/rendering/a-2.jpg" alt="Ray Traced Demoimage">](https://{{ site.website }}/{{ page.repo }})
+[<img src="/images/rendering/a-2.jpg" alt="Ray Traced Demoimage">]({{ site.website }}/{{ page.repo }})

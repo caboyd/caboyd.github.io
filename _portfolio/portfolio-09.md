@@ -7,7 +7,7 @@ repo: ships
 
 Moveable ship with affecting waves. Little mushrooms follow you around.
 
-[Live Demo Available]("https://pileopoop.itch.io/ships")  
+[Live Demo Available](https://pileopoop.itch.io/ships)  
 
 Built with Godot Game Engine.
 
